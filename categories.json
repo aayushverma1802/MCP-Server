@@ -1,0 +1,32 @@
+{
+  "categories": [
+    "Food & Dining",
+    "Transportation",
+    "Shopping",
+    "Entertainment",
+    "Bills & Utilities",
+    "Healthcare",
+    "Travel",
+    "Education",
+    "Personal Care",
+    "Home & Garden",
+    "Gifts & Donations",
+    "Business",
+    "Other"
+  ],
+  "subcategories": {
+    "Food & Dining": ["Restaurants", "Groceries", "Coffee", "Fast Food", "Delivery"],
+    "Transportation": ["Gas", "Public Transit", "Parking", "Uber/Taxi", "Car Maintenance"],
+    "Shopping": ["Clothing", "Electronics", "Books", "Household Items", "Online Shopping"],
+    "Entertainment": ["Movies", "Games", "Sports", "Concerts", "Streaming Services"],
+    "Bills & Utilities": ["Electricity", "Water", "Internet", "Phone", "Insurance"],
+    "Healthcare": ["Doctor Visits", "Pharmacy", "Dental", "Vision", "Fitness"],
+    "Travel": ["Hotels", "Flights", "Car Rental", "Activities", "Meals"],
+    "Education": ["Tuition", "Books", "Courses", "Supplies", "Training"],
+    "Personal Care": ["Haircut", "Cosmetics", "Spa", "Gym", "Supplements"],
+    "Home & Garden": ["Furniture", "Appliances", "Tools", "Plants", "Repairs"],
+    "Gifts & Donations": ["Birthday Gifts", "Holiday Gifts", "Charity", "Tips"],
+    "Business": ["Office Supplies", "Software", "Equipment", "Meals", "Travel"],
+    "Other": ["Miscellaneous", "Unexpected", "Cash Withdrawal"]
+  }
+}

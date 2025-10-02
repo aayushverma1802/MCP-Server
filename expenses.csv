@@ -1,0 +1,7 @@
+id,date,amount,category,subcategory,note
+1,2025-09-29,50.0,Food,Groceries,Weekly grocery shopping
+2,2025-09-28,25.5,Transportation,Taxi,Uber ride to office
+3,2025-09-27,120.0,Shopping,Clothing,New running shoes
+4,2025-09-26,15.75,Food,Dining Out,Lunch at cafe
+5,2025-09-25,85.0,Utilities,Electricity,Monthly electricity bill
+6,2025-09-24,45.0,Entertainment,Movies,Movie tickets and popcorn
