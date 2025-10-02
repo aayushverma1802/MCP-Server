@@ -79,4 +79,4 @@ def categories():
 
 if __name__ == "__main__":
     # The below line is changed to deploy your MCP to a public server
-    mcp.run(transport="http",host="0.0.0.0",port =8000)
+    mcp.run(transport="http",host="0.0.0.0",port=8000)
